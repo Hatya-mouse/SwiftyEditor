@@ -1,0 +1,210 @@
+
+/* Class = "NSMenuItem"; title = "検索と置換…"; ObjectID = "0Me-zG-Dar"; */
+"0Me-zG-Dar.title" = "検索と置換…";
+
+/* Class = "NSMenuItem"; title = "選択部分を検索に使用"; ObjectID = "0bg-Mo-ZSU"; */
+"0bg-Mo-ZSU.title" = "選択部分を検索に使用";
+
+/* Class = "NSMenuItem"; title = "SwiftyEditor"; ObjectID = "1Xt-HY-uBw"; */
+"1Xt-HY-uBw.title" = "SwiftyEditor";
+
+/* Class = "NSMenuItem"; title = "検索"; ObjectID = "1lz-RJ-l7L"; */
+"1lz-RJ-l7L.title" = "検索";
+
+/* Class = "NSMenu"; title = "スペルと文法"; ObjectID = "3IN-sU-3Bg"; */
+"3IN-sU-3Bg.title" = "スペルと文法";
+
+/* Class = "NSMenu"; title = "読み上げ"; ObjectID = "3rS-ZA-NoH"; */
+"3rS-ZA-NoH.title" = "読み上げ";
+
+/* Class = "NSMenuItem"; title = "フルスクリーンにする"; ObjectID = "4J7-dP-txa"; */
+"4J7-dP-txa.title" = "フルスクリーンにする";
+
+/* Class = "NSMenuItem"; title = "選択部分へジャンプ"; ObjectID = "4LF-5l-lqW"; */
+"4LF-5l-lqW.title" = "選択部分へジャンプ";
+
+/* Class = "NSMenuItem"; title = "SwiftyEditor を終了"; ObjectID = "4sb-4s-VLi"; */
+"4sb-4s-VLi.title" = "SwiftyEditor を終了";
+
+/* Class = "NSMenuItem"; title = "編集"; ObjectID = "5QF-Oa-p0T"; */
+"5QF-Oa-p0T.title" = "編集";
+
+/* Class = "NSMenuItem"; title = "SwiftyEditor について"; ObjectID = "5kV-Vb-QxS"; */
+"5kV-Vb-QxS.title" = "SwiftyEditor について";
+
+/* Class = "NSMenuItem"; title = "やり直す"; ObjectID = "6dh-zS-Vam"; */
+"6dh-zS-Vam.title" = "やり直す";
+
+/* Class = "NSButtonCell"; alternateTitle = "ファイルを再読み込みします"; ObjectID = "8xB-9t-oHm"; */
+"8xB-9t-oHm.alternateTitle" = "ファイルを再読み込みします";
+
+/* Class = "NSButtonCell"; alternateTitle = "選択中の場所にファイルを追加します"; ObjectID = "9M7-do-Mur"; */
+"9M7-do-Mur.alternateTitle" = "選択中の場所にファイルを追加します";
+
+/* Class = "NSMenuItem"; title = "ファイル"; ObjectID = "AMO-7F-lZV"; */
+"AMO-7F-lZV.title" = "ファイル";
+
+/* Class = "NSMenu"; title = "Main Menu"; ObjectID = "AYu-sK-qS6"; */
+"AYu-sK-qS6.title" = "Main Menu";
+
+/* Class = "NSTextFieldCell"; title = "HEADER CELL"; ObjectID = "BEH-Cc-eRF"; */
+"BEH-Cc-eRF.title" = "HEADER CELL";
+
+/* Class = "NSMenuItem"; title = "スペルと文法"; ObjectID = "Dv1-io-Yv7"; */
+"Dv1-io-Yv7.title" = "スペルと文法";
+
+/* Class = "NSButtonCell"; title = "保存"; ObjectID = "ERx-M1-bIU"; */
+"ERx-M1-bIU.title" = "保存";
+
+/* Class = "NSMenu"; title = "ヘルプ"; ObjectID = "F2S-fz-NVQ"; */
+"F2S-fz-NVQ.title" = "ヘルプ";
+
+/* Class = "NSMenuItem"; title = "Programmer ヘルプ"; ObjectID = "FKE-Sm-Kum"; */
+"FKE-Sm-Kum.title" = "Programmer ヘルプ";
+
+/* Class = "NSMenuItem"; title = "表示"; ObjectID = "H8h-7b-M4v"; */
+"H8h-7b-M4v.title" = "表示";
+
+/* Class = "NSMenuItem"; title = "スペルと文法を表示"; ObjectID = "HFo-cy-zxI"; */
+"HFo-cy-zxI.title" = "スペルと文法を表示";
+
+/* Class = "NSMenuItem"; title = "閉じる"; ObjectID = "HWV-hI-VDD"; */
+"HWV-hI-VDD.title" = "閉じる";
+
+/* Class = "NSButtonCell"; alternateTitle = "開く"; ObjectID = "HdE-lm-EOi"; */
+"HdE-lm-EOi.alternateTitle" = "開く";
+
+/* Class = "NSMenu"; title = "表示"; ObjectID = "HyV-fh-RgO"; */
+"HyV-fh-RgO.title" = "表示";
+
+/* Class = "NSTableColumn"; headerCell.title = "テーマ"; ObjectID = "Jh8-gZ-vuf"; */
+"Jh8-gZ-vuf.headerCell.title" = "テーマ";
+
+/* Class = "NSTextFieldCell"; title = "SwiftyEditor"; ObjectID = "Kcr-92-2F5"; */
+"Kcr-92-2F5.title" = "SwiftyEditor";
+
+/* Class = "NSMenuItem"; title = "全て表示"; ObjectID = "Kd2-mp-pUS"; */
+"Kd2-mp-pUS.title" = "全て表示";
+
+/* Class = "NSMenuItem"; title = "全てを手前に移動"; ObjectID = "LE2-aR-0XJ"; */
+"LE2-aR-0XJ.title" = "全てを手前に移動";
+
+/* Class = "NSMenuItem"; title = "サービス"; ObjectID = "NMo-om-nkz"; */
+"NMo-om-nkz.title" = "サービス";
+
+/* Class = "NSMenuItem"; title = "最小化"; ObjectID = "OY7-WF-poV"; */
+"OY7-WF-poV.title" = "最小化";
+
+/* Class = "NSMenuItem"; title = "SwiftyEditor を隠す"; ObjectID = "Olw-nP-bQN"; */
+"Olw-nP-bQN.title" = "SwiftyEditor を隠す";
+
+/* Class = "NSMenuItem"; title = "読み上げを停止"; ObjectID = "Oyz-dy-DGm"; */
+"Oyz-dy-DGm.title" = "読み上げを停止";
+
+/* Class = "NSMenuItem"; title = "ズーム"; ObjectID = "R4o-n2-Eq4"; */
+"R4o-n2-Eq4.title" = "ズーム";
+
+/* Class = "NSMenuItem"; title = "次を検索"; ObjectID = "RLZ-J0-qm5"; */
+"RLZ-J0-qm5.title" = "次を検索";
+
+/* Class = "NSMenuItem"; title = "全て選択"; ObjectID = "Ruw-6m-B2m"; */
+"Ruw-6m-B2m.title" = "全て選択";
+
+/* Class = "NSMenuItem"; title = "前を検索"; ObjectID = "SSf-3T-M6c"; */
+"SSf-3T-M6c.title" = "前を検索";
+
+/* Class = "NSButtonCell"; title = "テーマを変更"; ObjectID = "SZw-zn-AeG"; */
+"SZw-zn-AeG.title" = "テーマを変更";
+
+/* Class = "NSMenu"; title = "ウィンドウ"; ObjectID = "Td7-aD-5lo"; */
+"Td7-aD-5lo.title" = "ウィンドウ";
+
+/* Class = "NSButtonCell"; alternateTitle = "ファイルを削除します"; ObjectID = "Ud4-OX-dZX"; */
+"Ud4-OX-dZX.alternateTitle" = "ファイルを削除します";
+
+/* Class = "NSMenuItem"; title = "他を隠す"; ObjectID = "Vdr-fp-XzO"; */
+"Vdr-fp-XzO.title" = "他を隠す";
+
+/* Class = "NSMenu"; title = "編集"; ObjectID = "W48-6f-4Dl"; */
+"W48-6f-4Dl.title" = "編集";
+
+/* Class = "NSMenuItem"; title = "検索…"; ObjectID = "Yl0-54-eYF"; */
+"Yl0-54-eYF.title" = "検索…";
+
+/* Class = "NSMenuItem"; title = "読み上げを開始"; ObjectID = "Ynk-f8-cLZ"; */
+"Ynk-f8-cLZ.title" = "読み上げを開始";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "Yu5-5b-G5i"; */
+"Yu5-5b-G5i.title" = "Text Cell";
+
+/* Class = "NSMenuItem"; title = "ウィンドウ"; ObjectID = "aUF-d1-5bR"; */
+"aUF-d1-5bR.title" = "ウィンドウ";
+
+/* Class = "NSButtonCell"; alternateTitle = "選択中の場所にファイルを追加します"; ObjectID = "biL-qm-E9L"; */
+"biL-qm-E9L.alternateTitle" = "選択中の場所にファイルを追加します";
+
+/* Class = "NSButtonCell"; title = "変更"; ObjectID = "c5c-Oj-dkG"; */
+"c5c-Oj-dkG.title" = "変更";
+
+/* Class = "NSMenuItem"; title = "取り消す"; ObjectID = "dRJ-4n-Yzg"; */
+"dRJ-4n-Yzg.title" = "取り消す";
+
+/* Class = "NSMenu"; title = "ファイル"; ObjectID = "fTJ-dt-JZW"; */
+"fTJ-dt-JZW.title" = "ファイル";
+
+/* Class = "NSMenuItem"; title = "ペースト"; ObjectID = "gVA-U4-sdL"; */
+"gVA-U4-sdL.title" = "ペースト";
+
+/* Class = "NSWindow"; title = "SwiftyEditor について"; ObjectID = "hop-7X-udc"; */
+"hop-7X-udc.title" = "SwiftyEditor について";
+
+/* Class = "NSMenu"; title = "サービス"; ObjectID = "hz9-B4-Xy5"; */
+"hz9-B4-Xy5.title" = "サービス";
+
+/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "iVd-BW-fog"; */
+"iVd-BW-fog.title" = "Table View Cell";
+
+/* Class = "NSTextFieldCell"; title = "Label"; ObjectID = "ip2-vG-dQX"; */
+"ip2-vG-dQX.title" = "Label";
+
+/* Class = "NSMenu"; title = "検索"; ObjectID = "jlt-lM-RTI"; */
+"jlt-lM-RTI.title" = "検索";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "laO-1D-ufy"; */
+"laO-1D-ufy.title" = "Text Cell";
+
+/* Class = "NSMenuItem"; title = "入力中に文法チェック"; ObjectID = "mK6-2p-4JG"; */
+"mK6-2p-4JG.title" = "入力中に文法チェック";
+
+/* Class = "NSMenuItem"; title = "新規ウインドウ"; ObjectID = "mar-Dr-zLx"; */
+"mar-Dr-zLx.title" = "新規ウインドウ";
+
+/* Class = "NSTextFieldCell"; title = "Copyright © 2020 Shuntaro Kasatani. All rights reserved."; ObjectID = "or1-XO-iJg"; */
+"or1-XO-iJg.title" = "Copyright © 2020 Shuntaro Kasatani. All rights reserved.";
+
+/* Class = "NSMenuItem"; title = "消す"; ObjectID = "pa3-QI-u2k"; */
+"pa3-QI-u2k.title" = "消す";
+
+/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "qti-m3-GwC"; */
+"qti-m3-GwC.title" = "Table View Cell";
+
+/* Class = "NSMenuItem"; title = "入力中にスペルチェック"; ObjectID = "rbD-Rh-wIN"; */
+"rbD-Rh-wIN.title" = "入力中にスペルチェック";
+
+/* Class = "NSMenu"; title = "SwiftyEditor"; ObjectID = "uQy-DD-JDr"; */
+"uQy-DD-JDr.title" = "SwiftyEditor";
+
+/* Class = "NSMenuItem"; title = "カット"; ObjectID = "uRl-iY-unG"; */
+"uRl-iY-unG.title" = "カット";
+
+/* Class = "NSMenuItem"; title = "ヘルプ"; ObjectID = "wpr-3q-Mcd"; */
+"wpr-3q-Mcd.title" = "ヘルプ";
+
+/* Class = "NSMenuItem"; title = "コピー"; ObjectID = "x3v-GG-iWU"; */
+"x3v-GG-iWU.title" = "コピー";
+
+/* Class = "NSTextFieldCell"; title = "バージョン1.0（1）\n\n \n"; ObjectID = "xQo-bd-msj"; */
+"xQo-bd-msj.title" = "バージョン1.0（1）\n\n \n";
+
+/* Class = "NSMenuItem"; title = "読み上げ"; ObjectID = "xrE-MZ-jX0"; */
+"xrE-MZ-jX0.title" = "読み上げ";
